@@ -1,0 +1,13 @@
+apiVersion: v1
+entries:
+  activemq:
+  - apiVersion: v2
+    created: "2025-09-16T15:05:58.133426523-03:00"
+    description: A Helm chart of activemq for Kubernetes
+    digest: 9a770b4645ffe88d68cafdb4346eb2171bc0d19279c33a29ab9028cffaceb98e
+    name: activemq
+    type: application
+    urls:
+    - https://maty314.github.io/charts/charts/activemq-0.1.4.tgz
+    version: 0.1.4
+generated: "2025-09-16T15:05:58.132513401-03:00"
